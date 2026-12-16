@@ -159,3 +159,40 @@
     }
   });
 })();
+
+
+// ── ZIJNAVIGATIE ─────────────────────────────────────────────
+// Markeert in de linkerkolom welke sectie je aan het lezen bent.
+// Alleen actief op de homepage; elders bestaat .zij-nav niet.
+(function(){
+  var links = [].slice.call(document.querySelectorAll('.zij-nav a'));
+  if (!links.length) return;
+
+  var secties = links
+    .map(function(a){ return document.querySelector(a.getAttribute('href')); })
+    .filter(Boolean);
+  if (!secties.length) return;
+
+  function kies(){
+    var grens = window.innerHeight * 0.35;
+    var actief = secties[0];
+    secties.forEach(function(s){
+      if (s.getBoundingClientRect().top <= grens) actief = s;
+    });
+    links.forEach(function(a){
+      var hier = a.getAttribute('href') === '#' + actief.id;
+      a.classList.toggle('is-hier', hier);
+      if (hier) { a.setAttribute('aria-current', 'true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+
+  var bezig = false;
+  window.addEventListener('scroll', function(){
+    if (bezig) return;
+    bezig = true;
+    requestAnimationFrame(function(){ kies(); bezig = false; });
+  }, { passive: true });
+
+  kies();
+})();
