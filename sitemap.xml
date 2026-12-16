@@ -5,18 +5,40 @@
       xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
-
 <url>
   <loc>https://levihekman.nl/</loc>
-  <lastmod>2026-11-18T00:00:00+00:00</lastmod>
+  <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   <priority>1.0</priority>
 </url>
 
 <url>
-  <loc>https://levihekman.nl/portfolio.html</loc>
-  <lastmod>2026-11-18T00:00:00+00:00</lastmod>
+  <loc>https://levihekman.nl/werkgevers.html</loc>
+  <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  <priority>0.9</priority>
+</url>
+
+<url>
+  <loc>https://levihekman.nl/opdrachtgevers.html</loc>
+  <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  <priority>0.9</priority>
+</url>
+
+<url>
+  <loc>https://levihekman.nl/en/</loc>
+  <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  <priority>0.7</priority>
+</url>
+
+<url>
+  <loc>https://levihekman.nl/writeups/exploitketen.html</loc>
+  <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   <priority>0.6</priority>
 </url>
 
+<url>
+  <loc>https://levihekman.nl/privacy.html</loc>
+  <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  <priority>0.3</priority>
+</url>
 
 </urlset>

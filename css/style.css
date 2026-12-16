@@ -344,3 +344,47 @@ footer{border-top:1px solid var(--line);padding-block:1.8rem;display:flex;justif
   .nav-toggle{padding:.6rem .7rem;gap:0;min-width:44px;justify-content:center}
   .menu-woord{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 }
+
+/* ---------- portfolio-overzicht (16 dec 2026) ---------- */
+
+/* De gloedvlakken bleven, maar zachter: rust zonder dat het vlak wordt. */
+.aura{opacity:.45}
+
+/* twee ingangen onder de hero */
+.doors{display:grid;gap:.8rem;margin-top:2.4rem;grid-template-columns:1fr}
+@media(min-width:620px){.doors{grid-template-columns:1fr 1fr}}
+.door{
+  display:grid;gap:.35rem;padding:1.1rem 1.2rem;
+  border:1px solid var(--line);border-radius:.9rem;background:var(--surface);
+  transition:border-color .2s,transform .2s;
+}
+.door:hover{border-color:var(--gold);transform:translateY(-2px)}
+.door .k{font-family:var(--mono);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
+.door .v{color:var(--muted);font-size:.93rem}
+
+/* kopjes boven een groep projecten */
+.groep{
+  font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--dim);margin-top:clamp(2rem,4vw,3rem);padding-bottom:.9rem;
+}
+.cases + .groep{margin-top:clamp(2.6rem,5vw,3.6rem)}
+.groep-sub{color:var(--dim);font-size:.9rem;max-width:62ch;margin:-.35rem 0 1.2rem}
+.hero .groep-sub{margin-top:1.5rem}
+.groep-sub a{color:var(--gold-ink);border-bottom:1px solid rgba(211,160,84,.4)}
+
+/* losse tagrij buiten een project (Engelse pagina: gereedschap) */
+.ev{display:flex;flex-wrap:wrap;gap:.4rem}
+.ev > span,.ev > a{
+  font-family:var(--mono);font-size:.76rem;letter-spacing:.04em;color:var(--muted);
+  border:1px solid var(--line);border-radius:.3rem;padding:.3rem .55rem;
+}
+.ev > a{color:var(--gold-ink);border-color:rgba(211,160,84,.35)}
+.ev > a:hover{background:var(--gold-soft)}
+
+/* tekstlink naast een knop */
+.link-en{align-self:center;color:var(--muted);font-size:.95rem;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.link-en:hover{color:var(--text);border-bottom-color:var(--gold)}
+
+/* projectdetails als definitielijst (Engelse pagina) */
+.case .deflist{margin-top:.2rem;font-size:.9rem}
+.case .deflist dt{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
