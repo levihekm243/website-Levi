@@ -30,43 +30,61 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 </head>
-<body>
+<body class="stil">
 
 <div class="aura" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
 <div class="grain" aria-hidden="true"></div>
 
-<div class="page">
-<header class="nav">
-  <div class="nav-in">
-    <a class="mark" href="index.html"><b>LH</b>Levi Hekman</a>
-    <ul id="nav-menu">
-      <li><a href="index.html#werk">Werk</a></li>
-      <li><a href="werkgevers.html">Voor werkgevers</a></li>
-      <li><a href="opdrachtgevers.html">Voor opdrachtgevers</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
-      <li><a href="en/">English</a></li>
-    </ul>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-woord">Menu</span></button>
-  </div>
-</header>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
 
-<main id="top">
+<div class="lay">
+<aside class="zij">
+<div>
+<a class="naam-link" href="index.html">
+<img class="pasfoto" src="images/levi-vierkant.jpg" alt="" width="640" height="640">
+<span class="naam">Levi Hekman</span>
+</a>
+<p class="rol">Security, webdevelopment &amp; AI</p>
 
-<section class="sec wrap">
-<div class="sec-head">
-<p class="eyebrow">Voor werkgevers</p>
-<h2>Ik zoek mijn eerste rol in cyber security.</h2>
-<p class="lead">Ik volg de Ethical Hacker bootcamp (HBO) bij NOVI en ben daar nog niet mee klaar — dat zeg ik liever zelf dan dat je het later ontdekt. Daarnaast bouw en beheer ik een platform dat echt in gebruik is. Die combinatie is wat ik meebreng: ik weet wat een advies kost om door te voeren, omdat ik het zelf moet doen.</p>
+<nav class="zij-nav altijd" aria-label="Pagina&#39;s">
+<a href="index.html"><span class="streep"></span>Home</a>
+<a href="index.html#werk"><span class="streep"></span>Werk</a>
+<a href="werkgevers.html" class="is-hier" aria-current="page"><span class="streep"></span>Voor werkgevers</a>
+<a href="opdrachtgevers.html"><span class="streep"></span>Webdevelopment &amp; AI</a>
+<a href="check.html"><span class="streep"></span>Gratis check</a>
+<a href="en/"><span class="streep"></span>English</a>
+</nav>
 </div>
-<div class="split">
+
+<div class="zij-voet">
+<ul class="sociaal">
+<li><a href="https://github.com/levihekm243">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/levi-hekman/">LinkedIn</a></li>
+<li><a href="mailto:levihekman@icloud.com">E-mail</a></li>
+<li><a href="CV_Levi_Hekman.pdf">Cv</a></li>
+</ul>
+</div>
+</aside>
+
+<main class="inhoud" id="inhoud">
+
+<section>
+<p class="sec-naam">Voor werkgevers</p>
+<h1 class="paginakop">Ik zoek mijn eerste rol in cyber security.</h1>
+<p class="lead">Ik volg de Ethical Hacker bootcamp (HBO) bij NOVI en ben daar nog niet mee klaar — dat zeg ik liever zelf dan dat je het later ontdekt. Daarnaast bouw en beheer ik een platform dat echt in gebruik is. Die combinatie is wat ik meebreng: ik weet wat een advies kost om door te voeren, omdat ik het zelf moet doen.</p>
+</section>
+
+<section>
+<p class="sec-naam">Wat ik meebreng</p>
 <div class="prose">
 <p><b>Wat ik zoek.</b> Een juniorrol waarin ik kan leren van mensen die verder zijn. Ik kijk bewust breder dan alleen pentesten, omdat ik denk dat ik via een SOC- of engineeringrol sneller echte ervaring opdoe.</p>
 <p><b>Wat ik al kan.</b> Offensieve basisvaardigheden en webapplicatietesten uit de opleiding, en aan de bouwkant Next.js, TypeScript en Postgres in productie. Ik vertaal technische bevindingen naar risicogerichte aanbevelingen waar een organisatie iets mee kan.</p>
 <p><b>Waar ik aan werk.</b> De opleiding afronden, en de diepte in op de plek waar AI-systemen en beveiliging elkaar raken — wat gebeurt er als de invoer van zo'n systeem kwaadwillend is.</p>
-<p><b>Mijn werk staat op één plek.</b> De vier opleidingsopdrachten en wat ik in de praktijk gebouwd heb, staan samen in het <a href="index.html#werk">werkoverzicht</a>. De exploitketen heeft een eigen <a href="writeups/exploitketen.html">write-up</a>.</p>
 </div>
-<aside class="panel">
-<h3>In het kort</h3>
+</section>
+
+<section>
+<p class="sec-naam">In het kort</p>
 <dl class="deflist">
 <dt>Rollen</dt><dd>SOC-analist, security engineer, GRC, junior pentester</dd>
 <dt>Niveau</dt><dd>Junior — met begeleiding van ervaren collega's</dd>
@@ -78,23 +96,20 @@
 </dl>
 <div class="hero-cta mt-m">
 <a class="btn btn-g" href="CV_Levi_Hekman.pdf">Download mijn cv</a>
-</div>
-</aside>
-</div>
-<div class="hero-cta mt-m">
-<a class="btn btn-g" href="mailto:levihekman@icloud.com">Neem contact op</a>
-<a class="btn btn-o" href="index.html#werk">Bekijk mijn werk</a>
-<a class="btn btn-o" href="en/">English summary</a>
+<a class="btn btn-o" href="mailto:levihekman@icloud.com">Neem contact op</a>
 </div>
 </section>
 
-</main>
+<section>
+<p class="sec-naam">Verder kijken</p>
+<div class="prose">
+<p>Mijn werk en de vier opleidingsopdrachten staan samen in het <a href="index.html#werk">werkoverzicht</a>. De exploitketen heeft een eigen <a href="writeups/exploitketen.html">write-up</a>, en er is een <a href="en/">Engelse samenvatting</a>.</p>
+</div>
+</section>
 
-<footer class="wrap">
-<span>© 2026 Levi Hekman</span>
-<span class="foot-links"><a href="werkgevers.html">Voor werkgevers</a> · <a href="opdrachtgevers.html">Voor opdrachtgevers</a> · <a href="privacy.html">Privacy</a> · <a href="en/">English</a></span>
-<span>Nederland · Nederlands &amp; Engels</span>
-</footer>
+<p class="colofon"><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="en/">English</a><br>© 2026 Levi Hekman</p>
+
+</main>
 </div>
 <script src="js/main.js" defer></script>
 </body>

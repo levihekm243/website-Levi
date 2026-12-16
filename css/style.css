@@ -486,3 +486,29 @@ body.stil .aura{opacity:.3}
   .sec-lead{margin-bottom:.8rem}
   .item + .item{margin-top:0}
 }
+
+/* ---------- subpagina's in dezelfde tweekolomsvorm ---------- */
+.naam-link{display:grid;gap:1.1rem;justify-items:start}
+.naam-link .naam{font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.1rem);color:var(--text);
+                 line-height:1.1;transition:color .2s}
+.naam-link:hover .naam{color:var(--gold-ink)}
+
+/* op de homepage zit de sectienavigatie alleen op brede schermen; op een
+   subpagina is het de enige navigatie, dus die moet altijd zichtbaar zijn */
+.zij-nav.altijd{display:flex;flex-direction:column;gap:.1rem;margin-top:2.2rem}
+@media(max-width:1023px){
+  .zij-nav.altijd{border-top:1px solid var(--line);padding-top:.8rem}
+  .zij-nav.altijd a{display:flex;align-items:center;gap:.9rem;padding:.6rem 0;
+                    font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;
+                    text-transform:uppercase;color:var(--dim)}
+  .zij-nav.altijd .streep{display:block;width:1.6rem;height:1px;background:currentColor}
+  .zij-nav.altijd a.is-hier{color:var(--text)}
+  .zij-nav.altijd a.is-hier .streep{width:2.8rem;background:var(--gold)}
+}
+
+.paginakop{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.12;margin-bottom:1.1rem}
+.inhoud .lead{margin-bottom:.4rem}
+.inhoud > section > .scan{grid-column:1/-1}
+.inhoud > section > .deflist{margin-top:.2rem}
+.inhoud .prose + .hero-cta{margin-top:1.6rem}
+.item h3 + p{margin-top:.6rem}
