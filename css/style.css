@@ -472,3 +472,17 @@ body.stil .aura{opacity:.3}
 .colofon{margin-top:3rem;color:var(--dim);font-size:.82rem;max-width:58ch;line-height:1.7}
 .colofon a{color:var(--dim);border-bottom:1px solid var(--line-2)}
 .colofon a:hover{color:var(--muted)}
+
+/* Eén raster in de rechterkolom: alle kleine labels links op dezelfde
+   kantlijn, alle lopende tekst rechts op dezelfde kantlijn. Zonder dit
+   begint elke sectie op een andere plek en oogt het rommelig. */
+@media(min-width:760px){
+  .inhoud > section{display:grid;grid-template-columns:9.5rem minmax(0,1fr);
+                    column-gap:1.4rem;row-gap:.6rem;align-items:start}
+  .sec-naam{grid-column:1;grid-row:1;margin-bottom:0;padding-top:.3rem}
+  .inhoud > section > *{grid-column:2}
+  .inhoud > section > .sec-naam{grid-column:1}
+  .inhoud > section > .item{grid-column:1/-1}
+  .sec-lead{margin-bottom:.8rem}
+  .item + .item{margin-top:0}
+}
