@@ -136,29 +136,6 @@
 })();
 
 
-// ── MOBIEL MENU ─────────────────────────────────────────────────────────────
-// Geen inline handlers: die worden door de CSP geblokkeerd.
-(function(){
-  var btn = document.querySelector('.nav-toggle');
-  if (!btn) return;
-  var balk = btn.closest('.nav-in') || btn.closest('.nav');  // portfolio.html heeft een eigen navigatie
-  var menu = document.getElementById('nav-menu');
-  function zet(open){
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    balk.classList.toggle('is-open', open);
-  }
-  btn.addEventListener('click', function(){
-    zet(btn.getAttribute('aria-expanded') !== 'true');
-  });
-  if (menu) menu.addEventListener('click', function(e){
-    if (e.target.tagName === 'A') zet(false);
-  });
-  document.addEventListener('keydown', function(e){
-    if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true'){
-      zet(false); btn.focus();
-    }
-  });
-})();
 
 
 // ── ZIJNAVIGATIE ─────────────────────────────────────────────
@@ -168,7 +145,10 @@
   var links = [].slice.call(document.querySelectorAll('.zij-nav a'));
   if (!links.length) return;
 
+  // Op subpagina's wijzen deze links naar andere pagina's ('en/', '../index.html').
+  // Die zijn geen geldige CSS-selector, dus alleen echte ankers doorgeven.
   var secties = links
+    .filter(function(a){ return (a.getAttribute('href') || '').charAt(0) === '#'; })
     .map(function(a){ return document.querySelector(a.getAttribute('href')); })
     .filter(Boolean);
   if (!secties.length) return;
